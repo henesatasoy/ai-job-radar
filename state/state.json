@@ -2844,7 +2844,8 @@
    "2892327": "2026-12-30",
    "2892354": "2026-12-30",
    "2892475": "2026-12-30",
-   "2892500": "2026-12-30"
+   "2892500": "2026-12-30",
+   "2893980": "2026-12-30"
   },
   "Google DeepMind": {
    "100032880217858758": "2026-11-16",
@@ -13804,6 +13805,7 @@
    "0a1ba562-de05-4bc4-825b-53cf0762abf6": "2026-12-30",
    "0ab32a8b-fd9f-4104-8355-c022a9517481": "2026-12-30",
    "0c65d81c-4ebb-4092-8670-d6f84bc6136b": "2026-12-09",
+   "0c672c6a-9cf6-429b-b892-a2916743ff06": "2026-12-30",
    "0ddd8055-2ff0-462a-a292-5723b51757df": "2026-11-26",
    "0df914c7-2848-4a05-be1d-96f52909886d": "2026-12-30",
    "0f1d28da-0a1a-4c11-89ad-65264b4b79e6": "2026-11-19",
@@ -13815,6 +13817,7 @@
    "155b3ae2-f114-4f8e-af48-d16feb382ce2": "2026-12-30",
    "175c6939-981a-4229-9cd3-42850c8884af": "2026-12-09",
    "18333c4d-fbd7-402e-9fe5-8a7ad1015f4f": "2026-12-30",
+   "1851ae69-6c64-408b-81ba-a69fd9facbba": "2026-12-30",
    "1974678e-b722-4d93-9e19-395ee7e8e42a": "2026-12-30",
    "1bf8e680-df63-43cc-84a6-6e62dc39ed01": "2026-12-30",
    "1d37af16-344b-40df-acba-9deafa8f2e64": "2026-12-30",
@@ -13843,6 +13846,7 @@
    "3627840a-34a6-49f7-b73f-7a9db5ab80b4": "2026-12-30",
    "362b43b8-488b-42bc-aa20-afdfbde27ec6": "2026-12-30",
    "3643eb1f-6d38-4f0e-9e1a-b063bcfbd82d": "2026-12-30",
+   "381b1f2e-a4da-4ca1-9d74-76d652c5a6db": "2026-12-30",
    "3887c975-c1a0-4ff5-b88a-60dc62b3aeb6": "2026-12-30",
    "3a5ae13f-6e6c-4de9-860a-d1333f7ba749": "2026-12-30",
    "3afb7ef6-e031-44a0-90f4-9e88ea8581d4": "2026-11-26",
@@ -13866,6 +13870,7 @@
    "51102353-59c2-433c-86e4-10e96db534f5": "2026-11-19",
    "530f05a9-3b11-4294-bf86-20dcad8bd4d4": "2026-12-30",
    "587e137c-1490-419f-87e6-f5984a54b445": "2026-12-30",
+   "5e7db9e1-5ca8-42e0-bd4f-ccdc415f0489": "2026-12-30",
    "5f8c12c7-a72c-4c9c-bbb9-557ad98bacf1": "2026-12-30",
    "60743e63-e1f5-4403-8fcd-c7f9c4b3f651": "2026-12-30",
    "60fef2b0-65b6-4ab2-8a22-b7e88d81585b": "2026-12-30",
@@ -13911,6 +13916,7 @@
    "9166bb88-48a8-4f37-8345-ecc382e13a7a": "2026-12-22",
    "91a5036b-31ec-4ef8-ab80-3fd17560e61b": "2026-12-30",
    "9265f434-013d-4a7c-bf13-6cd2a5722820": "2026-12-30",
+   "933141d7-f52f-44e5-9657-9fb03c564e0a": "2026-12-30",
    "97e4c619-02a5-4ccd-a965-8d4f4bfa5437": "2026-12-30",
    "98a26563-10a6-4efd-a97e-06f215ed19be": "2026-12-30",
    "9a0d5c38-97e3-4124-b9cb-7401660fe01e": "2026-12-30",
@@ -13926,6 +13932,7 @@
    "a235d473-9419-4ebf-bd26-6d93dc31bf6f": "2026-12-09",
    "a38e64bc-e483-4a2b-96a6-532fdeb730f9": "2026-12-30",
    "a51371f8-d64b-488c-866f-06805815dc20": "2026-12-30",
+   "aa425f9b-47b9-4b2e-8ea7-b969ba7d161a": "2026-12-30",
    "adf2ce84-802a-4ab8-aa91-8ea9d8883280": "2026-12-23",
    "ae8ab0ed-cffd-4475-879a-b5efc7506a96": "2026-12-30",
    "af968999-dd6a-4133-975d-2921ddc90535": "2026-12-28",
@@ -13961,6 +13968,7 @@
    "d7df8e27-c2a5-4fdd-ae8b-47bb8e69e96b": "2026-12-30",
    "db0e277f-4878-4d68-9a47-7715d974d135": "2026-12-30",
    "dbb663c6-22c2-47cc-9418-33663fc140b1": "2026-12-30",
+   "dc997d51-6fa5-4614-a21e-9f63a4ae598c": "2026-12-30",
    "df288a0d-0b79-43b4-92b0-015bacffbf87": "2026-12-30",
    "e1378ad3-d199-4af1-a049-67b2bb03b9ce": "2026-12-30",
    "e26a9ead-b4d9-4d5e-ac14-9eb06915350d": "2026-12-30",
@@ -14368,6 +14376,7 @@
    "/opportunities/tauZuQSf7XsPdxnv": "2026-12-18",
    "/opportunities/tshSUgiBfiYKdvth": "2026-12-30",
    "/opportunities/uXuMVgkqj2FCuc3D": "2026-12-30",
+   "/opportunities/ucrQQmpne58r7Qm8": "2026-12-30",
    "/opportunities/v-5MjHtUqBaQfqdX": "2026-12-30",
    "/opportunities/v5ChlAlhsOV0AKyN": "2026-12-07",
    "/opportunities/vH5I13s8ECzvFB1G": "2026-12-24",
@@ -15352,6 +15361,7 @@
    "2d8798ac-4aaf-4fcb-ac6e-82df5f95151f": "2026-12-30",
    "2ee410a1-32da-4492-a6bc-2781d2aa4d79": "2026-12-30",
    "2efcff38-cee0-4082-927c-728b7800e8c4": "2026-11-30",
+   "2fda8171-0e7d-402c-846a-b2726860a798": "2026-12-30",
    "328a4744-a302-4690-a0b2-f402e495053a": "2026-12-30",
    "32c929ed-ed55-46a6-9867-d12fb6555bac": "2026-12-30",
    "3388afeb-f4c4-47be-8eed-4b09fefae8b4": "2026-11-23",
@@ -17026,51 +17036,51 @@
  "sources": {
   "AfterQuery": {
    "fail_streak": 0,
-   "last_count": 39,
+   "last_count": 38,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Alignerr": {
    "fail_streak": 0,
    "last_count": 49,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Alpheva": {
    "fail_streak": 0,
    "last_count": 134,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Anthropic": {
    "fail_streak": 0,
    "last_count": 735,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "AnyoneAI": {
    "fail_streak": 0,
    "last_count": 185,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Appen": {
    "fail_streak": 0,
    "last_count": 0,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Centific": {
-   "fail_streak": 8,
+   "fail_streak": 9,
    "last_count": 58,
    "last_error": "RetryError: HTTPSConnectionPool(host='centific.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/centific/Centific_Global/jobs (Caused by ResponseError('too many 429 error responses'))",
-   "last_fail": "2026-12-30T16:37:18+00:00",
+   "last_fail": "2026-12-30T22:26:45+00:00",
    "last_ok": "2026-12-28T03:23:57+00:00",
    "seeded": true
   },
@@ -17078,106 +17088,106 @@
    "fail_streak": 0,
    "last_count": 20,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "DataForce": {
    "fail_streak": 0,
-   "last_count": 748,
+   "last_count": 749,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Google DeepMind": {
    "fail_streak": 0,
    "last_count": 118,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Gramian Consulting": {
    "fail_streak": 0,
    "last_count": 106,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Innodata": {
    "fail_streak": 0,
-   "last_count": 124,
+   "last_count": 68,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Invisible": {
    "fail_streak": 0,
    "last_count": 817,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Invisible (US)": {
    "fail_streak": 0,
    "last_count": 20,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "LILT": {
    "fail_streak": 0,
    "last_count": 447,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "LILT (kurumsal)": {
    "fail_streak": 0,
-   "last_count": 21,
+   "last_count": 18,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Lionbridge": {
    "fail_streak": 0,
-   "last_count": 52,
+   "last_count": 51,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Lionbridge AI": {
    "fail_streak": 0,
    "last_count": 38,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Mercor": {
    "fail_streak": 0,
-   "last_count": 366,
+   "last_count": 348,
    "last_error": "",
    "last_fail": "2026-11-30T23:37:43+00:00",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Mindrift": {
    "fail_streak": 0,
    "last_count": 4234,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "OpenAI": {
    "fail_streak": 0,
    "last_count": 875,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "OpenTrain": {
    "fail_streak": 0,
    "last_count": 200,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Perle": {
@@ -17185,21 +17195,21 @@
    "last_count": 276,
    "last_error": "",
    "last_fail": "2026-11-14T14:03:51+00:00",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Productive Playhouse": {
    "fail_streak": 0,
    "last_count": 163,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "RWS": {
    "fail_streak": 0,
-   "last_count": 136,
+   "last_count": 112,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Rise Data Labs": {
@@ -17207,63 +17217,63 @@
    "last_count": 125,
    "last_error": "",
    "last_fail": "2026-12-18T22:10:40+00:00",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Sigma AI": {
    "fail_streak": 0,
    "last_count": 20,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Snorkel": {
    "fail_streak": 0,
    "last_count": 41,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Terac": {
    "fail_streak": 0,
-   "last_count": 39,
+   "last_count": 40,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "TransPerfect Community": {
    "fail_streak": 0,
    "last_count": 70,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Welo Data": {
    "fail_streak": 0,
    "last_count": 385,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "Wing Data": {
    "fail_streak": 0,
-   "last_count": 450,
+   "last_count": 449,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "iMerit": {
    "fail_streak": 0,
    "last_count": 25,
    "last_error": "",
-   "last_ok": "2026-12-30T16:37:18+00:00",
+   "last_ok": "2026-12-30T22:26:45+00:00",
    "seeded": true
   },
   "xAI": {
-   "fail_streak": 90,
+   "fail_streak": 91,
    "last_count": 298,
    "last_error": "HTTPError: 404 for https://job-boards.greenhouse.io/xai <!DOCTYPE html><html lang=\"en\"><head><meta name=\"robots\" content=\"noindex\"/><title>Page not found</title><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><link rel=\"stylesheet\" href=\"https://job-boards.",
-   "last_fail": "2026-12-30T16:37:18+00:00",
+   "last_fail": "2026-12-30T22:26:45+00:00",
    "last_ok": "2026-11-30T23:37:43+00:00",
    "seeded": true
   }
@@ -17705,6 +17715,7 @@
   "089a65859738543d": "2026-11-14",
   "089ba04d2b26aa03": "2026-11-14",
   "089e8ee1a5431e70": "2026-11-14",
+  "08a2a49e2ed894b8": "2026-12-30",
   "08a6bf9ecb0addfb": "2026-11-14",
   "08a76ae5864c370e": "2026-11-14",
   "08af7fc93d6b0d2f": "2026-11-14",
@@ -18950,6 +18961,7 @@
   "21d9d8e0c785b6ae": "2026-11-14",
   "21dc77d5c653d164": "2026-11-14",
   "21deb0bd748b41fe": "2026-11-14",
+  "21e7efa3a70b19c0": "2026-12-30",
   "21ef14e6b31dba82": "2026-11-14",
   "21fc77198a4c7c52": "2026-11-14",
   "21fdc3e190efc6c4": "2026-11-14",
@@ -20079,6 +20091,7 @@
   "37c80bf5612ee93f": "2026-11-14",
   "37cd1ea3a2e70c40": "2026-12-28",
   "37cdc78ecf65594e": "2026-11-14",
+  "37d1143155a8eec0": "2026-12-30",
   "37d2b5eb333709dc": "2026-11-14",
   "37d990e3ea8559ae": "2026-11-14",
   "37e4506ae53b0d90": "2026-11-14",
@@ -23185,6 +23198,7 @@
   "742a44a9d8145514": "2026-11-14",
   "7432e8c565fc2b11": "2026-12-11",
   "74336da0c17d1c58": "2026-12-25",
+  "743575e28bd84a4a": "2026-12-30",
   "743656cbb7794454": "2026-11-14",
   "743de6a9518b35f0": "2026-11-14",
   "744dca8721b3c6a0": "2026-11-14",
@@ -23942,6 +23956,7 @@
   "84035e5d30ad4896": "2026-11-14",
   "840534c119d38b32": "2026-11-14",
   "8407b1021c7738c1": "2026-11-14",
+  "84152c1ec0339703": "2026-12-30",
   "841574ef2723666e": "2026-11-14",
   "841d27217694a98c": "2026-11-14",
   "841e32c703cbdfb4": "2026-12-16",
@@ -24920,7 +24935,7 @@
   "971e35eeb3b9b4eb": "2026-11-14",
   "971fedb5cc7be32c": "2026-11-14",
   "9726b3ec6b4762ac": "2026-12-28",
-  "972cf1a61e6972f8": "2026-11-20",
+  "972cf1a61e6972f8": "2026-12-30",
   "972f5c8f933a284c": "2026-11-14",
   "97310ccfe5b23172": "2026-11-14",
   "9735d595149bdef8": "2026-12-17",
@@ -25463,6 +25478,7 @@
   "a1656af864206c5a": "2026-11-14",
   "a16a3ba49e94c161": "2026-11-14",
   "a16f59be640a8d68": "2026-11-14",
+  "a17570508debc402": "2026-12-30",
   "a179749bd1ab280d": "2026-12-21",
   "a17cd00afde37f7b": "2026-12-26",
   "a17f9bfa866da4ca": "2026-11-14",
@@ -26229,6 +26245,7 @@
   "b03ccb04de27c946": "2026-11-14",
   "b03ea50e7deedb34": "2026-11-14",
   "b0440efcd1bc5875": "2026-11-14",
+  "b0455350f4d6ed97": "2026-12-30",
   "b0456db97f15d2ef": "2026-11-14",
   "b046b481b8fe5832": "2026-11-14",
   "b04a0c1f8392a4f1": "2026-11-14",
@@ -27267,6 +27284,7 @@
   "c612915db2a8672b": "2026-11-14",
   "c612cb9b977b1d36": "2026-11-14",
   "c627145655da0416": "2026-11-14",
+  "c62f4ffe9ab4add3": "2026-12-30",
   "c6331c6cb189129d": "2026-11-14",
   "c634a31010062259": "2026-11-14",
   "c63734a4b78a3eb1": "2026-11-14",
@@ -27774,6 +27792,7 @@
   "d074799d92a7d52d": "2026-11-14",
   "d079843abc77750f": "2026-12-29",
   "d07cef6847fa90a5": "2026-11-14",
+  "d07cfb259b064962": "2026-12-30",
   "d082bd85c92de932": "2026-11-14",
   "d0882412042580b7": "2026-11-14",
   "d0893fdc9b5e8afd": "2026-11-14",
