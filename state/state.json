@@ -13334,6 +13334,7 @@
    "cmwckmwfa005f08lc59n5eb1m": "2027-01-02",
    "cmwckmwkj005h08lcesrkcy7s": "2027-01-02",
    "cmwckmwpk005j08lcgq9jibzt": "2027-01-02",
+   "cmwdczwyq000008ia0a835mkd": "2027-01-02",
    "cmwdd9ych000008l56mute5xz": "2027-01-02",
    "cmwddu4wx000108jpkkit7dt9": "2026-11-19",
    "cmwde2c4a004d07kzmw1dwnoo": "2026-12-11",
@@ -14650,6 +14651,7 @@
    "/opportunities/0HN4cwPrem_3TQAs": "2026-11-16",
    "/opportunities/0UMpq1kPYjbFjZPb": "2026-11-23",
    "/opportunities/0WGZd8H5rAiYfN3J": "2026-12-22",
+   "/opportunities/0g7kbIFHQAEayGIw": "2027-01-02",
    "/opportunities/2MFRHlKbmyEqddXr": "2026-12-23",
    "/opportunities/2pRgMkvQ2ETqqg9S": "2027-01-02",
    "/opportunities/3gq4mTBQHQvq718f": "2027-01-02",
@@ -16557,9 +16559,6 @@
    "t": "2026-11-26T14:19:40+00:00"
   },
   {
-   "t": "2026-11-26T14:19:40+00:00"
-  },
-  {
    "t": "2026-11-27T14:56:16+00:00"
   },
   {
@@ -17434,6 +17433,9 @@
   },
   {
    "t": "2027-01-02T01:19:35+00:00"
+  },
+  {
+   "t": "2027-01-02T14:53:40+00:00"
   }
  ],
  "sources": {
@@ -17441,49 +17443,49 @@
    "fail_streak": 0,
    "last_count": 38,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Alignerr": {
    "fail_streak": 0,
    "last_count": 49,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Alpheva": {
    "fail_streak": 0,
    "last_count": 134,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Anthropic": {
    "fail_streak": 0,
    "last_count": 737,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "AnyoneAI": {
    "fail_streak": 0,
    "last_count": 185,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Appen": {
    "fail_streak": 0,
    "last_count": 0,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Centific": {
-   "fail_streak": 8,
+   "fail_streak": 9,
    "last_count": 59,
    "last_error": "RetryError: HTTPSConnectionPool(host='centific.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/centific/Centific_Global/jobs (Caused by ResponseError('too many 429 error responses'))",
-   "last_fail": "2027-01-02T07:50:40+00:00",
+   "last_fail": "2027-01-02T14:52:09+00:00",
    "last_ok": "2026-12-31T02:58:38+00:00",
    "seeded": true
   },
@@ -17491,77 +17493,77 @@
    "fail_streak": 0,
    "last_count": 20,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "DataForce": {
    "fail_streak": 0,
    "last_count": 750,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Google DeepMind": {
    "fail_streak": 0,
    "last_count": 115,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Gramian Consulting": {
    "fail_streak": 0,
    "last_count": 106,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Innodata": {
    "fail_streak": 0,
    "last_count": 68,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Invisible": {
    "fail_streak": 0,
    "last_count": 817,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Invisible (US)": {
    "fail_streak": 0,
    "last_count": 20,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "LILT": {
    "fail_streak": 0,
    "last_count": 448,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "LILT (kurumsal)": {
    "fail_streak": 0,
    "last_count": 18,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Lionbridge": {
    "fail_streak": 0,
    "last_count": 46,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Lionbridge AI": {
    "fail_streak": 0,
    "last_count": 38,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Mercor": {
@@ -17569,28 +17571,28 @@
    "last_count": 348,
    "last_error": "",
    "last_fail": "2026-11-30T23:37:43+00:00",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Mindrift": {
    "fail_streak": 0,
    "last_count": 4222,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "OpenAI": {
    "fail_streak": 0,
    "last_count": 875,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "OpenTrain": {
    "fail_streak": 0,
    "last_count": 200,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Perle": {
@@ -17598,21 +17600,21 @@
    "last_count": 276,
    "last_error": "",
    "last_fail": "2026-11-14T14:03:51+00:00",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Productive Playhouse": {
    "fail_streak": 0,
    "last_count": 163,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "RWS": {
    "fail_streak": 0,
    "last_count": 112,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Rise Data Labs": {
@@ -17620,63 +17622,63 @@
    "last_count": 125,
    "last_error": "",
    "last_fail": "2026-12-18T22:10:40+00:00",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Sigma AI": {
    "fail_streak": 0,
    "last_count": 18,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Snorkel": {
    "fail_streak": 0,
    "last_count": 41,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Terac": {
    "fail_streak": 0,
-   "last_count": 38,
+   "last_count": 39,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "TransPerfect Community": {
    "fail_streak": 0,
    "last_count": 70,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Welo Data": {
    "fail_streak": 0,
    "last_count": 382,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "Wing Data": {
    "fail_streak": 0,
    "last_count": 449,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "iMerit": {
    "fail_streak": 0,
    "last_count": 25,
    "last_error": "",
-   "last_ok": "2027-01-02T07:50:40+00:00",
+   "last_ok": "2027-01-02T14:52:09+00:00",
    "seeded": true
   },
   "xAI": {
-   "fail_streak": 100,
+   "fail_streak": 101,
    "last_count": 298,
    "last_error": "HTTPError: 404 for https://job-boards.greenhouse.io/xai <!DOCTYPE html><html lang=\"en\"><head><meta name=\"robots\" content=\"noindex\"/><title>Page not found</title><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><link rel=\"stylesheet\" href=\"https://job-boards.",
-   "last_fail": "2027-01-02T07:50:40+00:00",
+   "last_fail": "2027-01-02T14:52:09+00:00",
    "last_ok": "2026-11-30T23:37:43+00:00",
    "seeded": true
   }
@@ -24593,6 +24595,7 @@
   "88257f63daa0a896": "2026-12-03",
   "8829725298ac87b4": "2026-11-14",
   "882c9f90f0a28930": "2026-11-14",
+  "882f0c36a93209c0": "2027-01-02",
   "882f9d848ae4dc0c": "2026-11-14",
   "88372ed64c5e09c8": "2026-11-14",
   "883a6126b1e69e69": "2026-11-14",
@@ -27088,6 +27091,7 @@
   "b939b25437dafcb4": "2026-11-14",
   "b93b41234bd76f30": "2026-11-14",
   "b945c31c253e3b40": "2026-11-14",
+  "b945c546f3c0c061": "2027-01-02",
   "b94609cca37e8c55": "2026-11-14",
   "b94ec03a54114693": "2026-11-14",
   "b9532d6e9a2d1819": "2026-11-14",
